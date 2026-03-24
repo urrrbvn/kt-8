@@ -1,0 +1,9 @@
+{
+  "name": "factor-analysis-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Простой прототип факторного анализа на Vanilla JS",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
